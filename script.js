@@ -62,8 +62,8 @@ function playMidnightChime() {}
 const TARGET_PASSCODE = "2008"; // 4-digit passcode
 
 const SHINCHAN_GIFS = {
-  ask: "assets/shinchan-birthday.png",
-  wrong: "assets/shinchan-wrong.png"
+  ask: "shinchan-birthday.png",
+  wrong: "shinchan-wrong.png"
 };
 
 let enteredDigits = "";
@@ -211,9 +211,9 @@ function triggerElementAnim(el, animClass) {
 }
 
 /* ─── SURPRISE CHOICE INTERACTION (YES / NO) ─── */
-const DANCE_GIF_URL = "assets/shinchan-dance.gif";
-const PLEADING_GIF_URL = "assets/shinchan-pleading.gif";
-const EXCITED_GIF_URL = "assets/shinchan-excited.gif";
+const DANCE_GIF_URL = "shinchan-dance.gif";
+const PLEADING_GIF_URL = "shinchan-pleading.gif";
+const EXCITED_GIF_URL = "shinchan-excited.gif";
 
 function handleChoice(choice) {
   const danceGif = document.getElementById('dance-gif');
